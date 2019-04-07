@@ -1,10 +1,13 @@
-Architektura aplikacji
+## Architektura aplikacji
 Zespołowo została podjęta decyzja odnośnie oparcie projektu o silnik Unity. Jest to popularny, przystępny w użyciu silnik 3D do produkcji gier komputerowych. Swoją popularność zdobył ze względu na brak wstępnych opłat i dużą społeczność tworzącą materiały szkoleniowe i poradniki do początkujących, którzy chcieliby zacząć przygodę z GameDevem.
 Użycie Unity bezpośrednio określa ramową strukturę projektu i obiektów w nim się znajdujących. Istnieje kilka głównych typów obiektów na których operuje stwórca gry:
+
 Scene - Obiekt sceny będącej miejsce trwania rozgrywki. To na niej znajdują się wszystkie obiekty gry (GameObject). Jedna scena reprezentuje zazwyczaj jeden poziom gry lub jego część.
 GameObject - Podstawowy typ obiektu w dziedzinie, po którym dziedziczą wszystko obiekty które mogą obyć umieszczone na scenie. Obiekty gry stanową kontener dla pomniejszych komponentów takich jak renderer, collider, skrypty, komponenty fizyki itp.
+
 Script - Komponent zawarty w obiekcie gry w których w języku skryptowym znajduje się właściwa logika danego elementu w grze (np. implementacja sterowania postacią).
 Prefab - Obiekt stanowiący formę lub wzór obiektu który umożliwia prostsze dodawanie podobnych lub takich samych obiektów na scenę i później ich masową edycję.
+
 Obecność tych elementów definiuje architekturę gry w związku z tym że wszystkie te elementy zawierają się w sobie nawzajem bądź mają do siebie nawzajem odniesienia umożliwiające ich komunikacji w wyniku której gra działa. 
 Do zarządzania elementami które powinny być aktywne przez całą rozgrywkę (obecny stan gracza, zebrane przez niego przedmioty etc.) zastosowany zostanie wzorzec projektowy singleton, umożliwiający stworzenie pojedynczego obiektu-managera, który będzie w stanie zarządzać stanem gry oraz udostępniać wszystkim potrzebującym tego klasom metody umożliwiające jego zmianę w kontrolowany sposób.
 
