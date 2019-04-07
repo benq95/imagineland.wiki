@@ -1,0 +1,3 @@
+-Zakup paczki przydatnych assetów
+-Utworzenie przykładowej, testowej sceny
+-Wstępne tworzenie ruchu, zorientowanie się że do poprawnego działania systemów ruchu przydatne jest zablokowanie obrotu
