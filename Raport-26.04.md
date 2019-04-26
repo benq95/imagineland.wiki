@@ -1,0 +1,2 @@
+- Dodanie grafik i podstawowych animacji do przedmiotów zbieralnych oraz pierwszego bossa
+- Dokończenie prac nad mechanikami pierwszego bossa
