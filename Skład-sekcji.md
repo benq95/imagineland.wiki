@@ -5,3 +5,4 @@ Imię - Nick githubowy
 4. Zbyszek Pamuła - xiens
 5. Mateusz Mazurek - Orzel94
 6. Kamil Rutkowski - kamilRutkowski
+7. Szymon Kempa - kemp4
