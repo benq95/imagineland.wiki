@@ -1,10 +1,6 @@
 -Rodzaj: platformówka 2D z widokiem z boku
 -Tematyka: przygody młodego dziecka przeżywającego przygody przy pomocy potęgi swojej wyobraźni. W toku rozgrywki będzie w stanie dzięki temu stosować nadnaturalne moce, walczyć z przeciwnikami etc. 	
--Zakres pracy:
-Prototyp
-XYZ
-Wersja finalna
-XYZ
+
 -Wstępne wymagania:
 0. Ekran fabuły/ wprowadzenia
 Uciekamy przed krowami do lasu
