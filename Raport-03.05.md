@@ -1,0 +1,3 @@
+- Dopracowywanie huśtania się na linie - ustalenie dokładnego flow zachowania w grze, przetestowanie wykrywania gracza przez trigger, działające wystrzeliwywanie linki i wiszenie na niej
+- Dalsze prace nad sceną - dodanie kolców
+- Dopracowanie walki z pierwszym bossem. Wciąż potrzebne są hit-boxy do ostatniej fazy walki
