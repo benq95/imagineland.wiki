@@ -1,0 +1,3 @@
+- Poprawki w pierwszym etapie, m.in naprawienie kolizji (problem z przenikaniem przez platformy nie powinien się powtarzać)
+- Poprawki do wilka
+- Dodanie podstawowego pirata, utworzenie pirackiego bossa w oparciu o minotaura
