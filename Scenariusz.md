@@ -5,33 +5,33 @@ c)Wstępne wymagania:
 0. Ekran fabuły/ wprowadzenia
 Uciekamy przed krowami do lasu
 1. Las - etap wprowadzający
--skakanie po wysokich drzewach
--bujanie się po linie
--znajdowanie nowych broni: bicz
--życia wypadają z przeciwników
--Na końcu lasu boss minotaur
+- skakanie po wysokich drzewach
+- bujanie się po linie
+- znajdowanie nowych broni: bicz
+- życia wypadają z przeciwników
+- Na końcu lasu boss minotaur
 2. Statek piracki
--kawałki mapy skarbów do zabrania
--jak się uda skarb na poziomie podwodnym
--statki toną, bujają się
--znalezienie sprzętu do nurkowania
--na końcu boss pirat
+- kawałki mapy skarbów do zabrania
+- jak się uda skarb na poziomie podwodnym
+- statki toną, bujają się
+- znalezienie sprzętu do nurkowania
+- na końcu boss pirat
 3. Podwodny poziom
--uciekamy przed rekinem z poprzedniego etapu
--Na końcu walka z bossem Kałamarnica
+- uciekamy przed rekinem z poprzedniego etapu
+- Na końcu walka z bossem Kałamarnica
 
 d)Sposób prezentacji
-Obrazek+Tekst, prezentowane w formie okna GUI które pojawia się na początku/końcu etapu, wyłączając tymczasowo kontrolę nad postacią. Okna nie robią nic poza prezentacją fabuły. Ze względu na brak odpowiednich grafików tymczasowo używane będą stockowe zdjęcia, najważniejsze jest po prostu to żeby okna działały, wygląd pozostaje na razie kwestią drugorzędną.
+- Obrazek+Tekst, prezentowane w formie okna GUI które pojawia się na początku/końcu etapu, wyłączając tymczasowo kontrolę nad postacią. Okna nie robią nic poza prezentacją fabuły. Ze względu na brak odpowiednich grafików tymczasowo używane będą stockowe zdjęcia, najważniejsze jest po prostu to żeby okna działały, wygląd pozostaje na razie kwestią drugorzędną.
 Wszystkie 'początkowe' sekwencje fabularne kończone tym samym obrazkiem oraz zwrotem "Z odrobiną wyobraźni wszystko jest przyjemniejsze".
 
 e)Pierwszy etap:
--Idylliczne obrazki wsi, lasu, krowy
--Cztery plansze na start - informacja że nasza postać odwiedza dziadków; obok ich domu jest niewielki lasek; hodują zwierzęta i gdzieś im się zawieruszyła krowa której mamy szukać.
--Zakończenie - dostajemy skrócony opis tego co się naprawdę wydarzyło. Poszliśmy do lasu, wspięliśmy się na drzewo, znaleźliśmy krowę, zawołaliśmy dziadka.
+- Idylliczne obrazki wsi, lasu, krowy
+- Cztery plansze na start - informacja że nasza postać odwiedza dziadków; obok ich domu jest niewielki lasek; hodują zwierzęta i gdzieś im się zawieruszyła krowa której mamy szukać.
+- Zakończenie - dostajemy skrócony opis tego co się naprawdę wydarzyło. Poszliśmy do lasu, wspięliśmy się na drzewo, znaleźliśmy krowę, zawołaliśmy dziadka.
 
 
 f)Drugi etap:
--Idylliczne obrazki plaży
+- Idylliczne obrazki plaży
 - Trzy plansze na start - informacja że poszliśmy z dziadkami na plażę nad jeziorem, że można tam trochę pływać i budować zamki z piasku, i że mogliśmy zabrać figurkę pirata.
 - Zakończenie - dostajemy skrócony opis tego, że nasz bohater po prostu się bawił figurką w zamku z piasku. Jeśli znaleźliśmy mapę skarbu to dostajemy dodatkową planszę, że w wodzie pływała butelka z listem jak w pirackich filmach, tylko niestety bez listu.
 
