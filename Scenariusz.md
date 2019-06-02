@@ -28,10 +28,14 @@ e)Pierwszy etap:
 -Idylliczne obrazki wsi, lasu, krowy
 -Cztery plansze na start - informacja że nasza postać odwiedza dziadków; obok ich domu jest niewielki lasek; hodują zwierzęta i gdzieś im się zawieruszyła krowa której mamy szukać.
 -Zakończenie - dostajemy skrócony opis tego co się naprawdę wydarzyło. Poszliśmy do lasu, wspięliśmy się na drzewo, znaleźliśmy krowę, zawołaliśmy dziadka.
+
+
 f)Drugi etap:
 -Idylliczne obrazki plaży
 - Trzy plansze na start - informacja że poszliśmy z dziadkami na plażę nad jeziorem, że można tam trochę pływać i budować zamki z piasku, i że mogliśmy zabrać figurkę pirata.
 - Zakończenie - dostajemy skrócony opis tego, że nasz bohater po prostu się bawił figurką w zamku z piasku. Jeśli znaleźliśmy mapę skarbu to dostajemy dodatkową planszę, że w wodzie pływała butelka z listem jak w pirackich filmach, tylko niestety bez listu.
+
+
 g)Etap podwodny:
 - Zdjęcie wanny pełnej wody
 - Informacja o zakończeniu długiego dnia - po dniu tak pełnym wrażeń trzeba się wykąpać. 
