@@ -1,7 +1,7 @@
--Rodzaj: platformówka 2D z widokiem z boku
--Tematyka: przygody młodego dziecka przeżywającego przygody przy pomocy potęgi swojej wyobraźni. W toku rozgrywki będzie w stanie dzięki temu stosować nadnaturalne moce, walczyć z przeciwnikami etc. 	
+a)Rodzaj: platformówka 2D z widokiem z boku
+b)Tematyka: przygody młodego dziecka przeżywającego przygody przy pomocy potęgi swojej wyobraźni. W toku rozgrywki będzie w stanie dzięki temu stosować nadnaturalne moce, walczyć z przeciwnikami etc. 	
 
--Wstępne wymagania:
+c)Wstępne wymagania:
 0. Ekran fabuły/ wprowadzenia
 Uciekamy przed krowami do lasu
 1. Las - etap wprowadzający
@@ -20,3 +20,19 @@ Uciekamy przed krowami do lasu
 -uciekamy przed rekinem z poprzedniego etapu
 -Na końcu walka z bossem Kałamarnica
 
+d)Sposób prezentacji
+Obrazek+Tekst, prezentowane w formie okna GUI które pojawia się na początku/końcu etapu, wyłączając tymczasowo kontrolę nad postacią. Okna nie robią nic poza prezentacją fabuły. Ze względu na brak odpowiednich grafików tymczasowo używane będą stockowe zdjęcia, najważniejsze jest po prostu to żeby okna działały, wygląd pozostaje na razie kwestią drugorzędną.
+Wszystkie 'początkowe' sekwencje fabularne kończone tym samym obrazkiem oraz zwrotem "Z odrobiną wyobraźni wszystko jest przyjemniejsze".
+
+e)Pierwszy etap:
+-Idylliczne obrazki wsi, lasu, krowy
+-Cztery plansze na start - informacja że nasza postać odwiedza dziadków; obok ich domu jest niewielki lasek; hodują zwierzęta i gdzieś im się zawieruszyła krowa której mamy szukać.
+-Zakończenie - dostajemy skrócony opis tego co się naprawdę wydarzyło. Poszliśmy do lasu, wspięliśmy się na drzewo, znaleźliśmy krowę, zawołaliśmy dziadka.
+f)Drugi etap:
+-Idylliczne obrazki plaży
+- Trzy plansze na start - informacja że poszliśmy z dziadkami na plażę nad jeziorem, że można tam trochę pływać i budować zamki z piasku, i że mogliśmy zabrać figurkę pirata.
+- Zakończenie - dostajemy skrócony opis tego, że nasz bohater po prostu się bawił figurką w zamku z piasku. Jeśli znaleźliśmy mapę skarbu to dostajemy dodatkową planszę, że w wodzie pływała butelka z listem jak w pirackich filmach, tylko niestety bez listu.
+g)Etap podwodny:
+- Zdjęcie wanny pełnej wody
+- Informacja o zakończeniu długiego dnia - po dniu tak pełnym wrażeń trzeba się wykąpać. 
+- Na zakończenie podsumowanie liczby punktów uzyskanych w trakcie rozgrywki oraz stockowe zdjęcie dziecka z dziadkami. 
