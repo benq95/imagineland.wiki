@@ -1,3 +1,7 @@
+Historia zmian:
+- 7 kwietnia - utworzenie - Robert Dulemba
+- 2 czerwca - dodanie punktów od d) do g)
+
 a)Rodzaj: platformówka 2D z widokiem z boku
 b)Tematyka: przygody młodego dziecka przeżywającego przygody przy pomocy potęgi swojej wyobraźni. W toku rozgrywki będzie w stanie dzięki temu stosować nadnaturalne moce, walczyć z przeciwnikami etc. 	
 
